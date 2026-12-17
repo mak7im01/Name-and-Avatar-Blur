@@ -6,7 +6,7 @@
 
 ## Благодарности
 
-За идею взят аддон **[Name Blur]** от [diram1x](https://github.com/Diramix)
+За идею взят аддон **Name Blur** от [diram1x](https://github.com/Diramix)
 
 ---
 
