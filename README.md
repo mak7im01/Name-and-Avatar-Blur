@@ -6,7 +6,7 @@
 
 ## Благодарности
 
-За идею взят аддон **[Name Blur](https://github.com/Diramix/Name-Blur)** от [diram1x](https://github.com/Diramix)
+За идею взят аддон **[Name Blur]** от [diram1x](https://github.com/Diramix)
 
 ---
 
@@ -24,6 +24,3 @@ Name and Avatar Blur применяет эффект размытия к сле�
 * Плавное размытие имени
 * Круглая форма размытия для аватара
 * Настройка включения/выключения блюра прямо в PulseSync без перезагрузки страницы
-
-
-  ## <img width="155" height="61" alt="image" src="https://github.com/user-attachments/assets/0505e2f8-1525-4cfe-81bf-51a4e7d14efe" />
