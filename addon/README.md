@@ -24,3 +24,5 @@ Name and Avatar Blur применяет эффект размытия к сле�
 * Плавное размытие имени
 * Круглая форма размытия для аватара
 * Настройка включения/выключения блюра прямо в PulseSync без перезагрузки страницы
+
+<img width="155" height="61" alt="Name and Avatar Blur_0" src="https://github.com/user-attachments/assets/8e982a52-05d5-411c-9068-2ae96a9f369b" />
